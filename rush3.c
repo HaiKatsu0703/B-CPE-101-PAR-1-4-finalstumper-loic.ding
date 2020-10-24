@@ -34,7 +34,7 @@ int check_case(char *buff)
     if (buff[0] == 'A')
         res = other_case(buff);
     else if (buff[0] == 'B')
-        res = special_case(buff);
+        res = 6;
     return res;
 }
 
@@ -42,6 +42,9 @@ int print_res(char *buff)
 {
     if (check_case(buff) == 0) {
         my_putstr("none");
+        return 0;
+    } else if (check_case(buff) == 6) {
+        print_spec(buff);
         return 0;
     }
     my_putstr("[rush1-");
