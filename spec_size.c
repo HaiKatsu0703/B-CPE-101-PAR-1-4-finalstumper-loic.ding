@@ -27,3 +27,20 @@ int height(char *buff)
     }
     return hei;
 }
+
+void print_spec(char *buff)
+{
+    my_putstr("[rush1-3] ");
+    my_put_nbr(length(buff));
+    my_putchar(' ');
+    my_put_nbr(height(buff));
+    my_putstr(" || [rush1-4] ");
+    my_put_nbr(length(buff));
+    my_putchar(' ');
+    my_put_nbr(height(buff));
+    my_putstr(" || [rush1-5] ");
+    my_put_nbr(length(buff));
+    my_putchar(' ');
+    my_put_nbr(height(buff));
+    my_putchar('\n');
+}
