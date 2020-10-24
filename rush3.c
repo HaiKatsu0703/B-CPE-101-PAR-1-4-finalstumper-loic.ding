@@ -7,15 +7,37 @@
 
 #include "my.h"
 
-void print_res()
+int other_case(char *buff)
 {
+    for (int i = 0; buff[i] != '\0'; i++) {
+    }
+}
+
+int check_case(char *buff)
+{
+    if (buff[0] == 'o')
+        return 1;
+    if (buff[0] == '/' || buff[0] == '*')
+        return 2;
+    if (buff[0] == 'A' || buff[0] == 'B')
+        other_case(buff);
+}
+
+int print_res(char *buff)
+{
+    if (check_case(buff) == 0) {
+        my_putstr("none");
+        return 0;
+    }
     my_putstr("[rush1-");
+    my_put_nbr(check_case(buff));
+    my_putchar('\n');
+    return 0;
 }
 
 char *rush3(char *buff)
 {
-    char *str = malloc(sizeof(buff) + 1);
-    print_res();
+    print_res(buff);
     return 0;
 }
 
