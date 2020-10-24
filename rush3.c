@@ -9,18 +9,33 @@
 
 int other_case(char *buff)
 {
-    for (int i = 0; buff[i] != '\0'; i++) {
+    int i = 0;
+
+    for (int j = 1; buff[j] != '\n'; j++) {
+        if (buff[0] == 'A' && buff[j] == 'A')
+            return 3;
     }
+    for (; buff[i] != '\0'; i++);
+    if (buff[i - 2] == 'C')
+        return 4;
+    else if (buff[i - 2] == 'A')
+        return 5;
+    return 0;
 }
 
 int check_case(char *buff)
 {
+    int res = 0;
+
     if (buff[0] == 'o')
-        return 1;
-    if (buff[0] == '/' || buff[0] == '*')
-        return 2;
-    if (buff[0] == 'A' || buff[0] == 'B')
-        other_case(buff);
+        res = 1;
+    else if (buff[0] == '/' || buff[0] == '*')
+        res = 2;
+    if (buff[0] == 'A')
+        res = other_case(buff);
+    else if (buff[0] == 'B')
+        res = special_case(buff);
+    return res;
 }
 
 int print_res(char *buff)
