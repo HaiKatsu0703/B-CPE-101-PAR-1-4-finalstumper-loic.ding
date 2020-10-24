@@ -47,3 +47,4 @@ char **my_str_to_word_array(char const *str);
 
 int length(char *buff);
 int height(char *buff);
+void print_spec(char *buff);
