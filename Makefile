@@ -6,6 +6,7 @@
 ##
 
 SRC		=	rush3.c		\
+			size.c		\
 
 OBJ		=	$(SRC.c)
 

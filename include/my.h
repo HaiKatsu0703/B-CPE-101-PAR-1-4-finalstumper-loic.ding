@@ -44,3 +44,6 @@ char *my_strncat(char *dest, char const *src, int nb);
 char *my_strdup(char const *src);
 int my_show_word_array(char *const *tab);
 char **my_str_to_word_array(char const *str);
+
+int length(char *buff);
+int height(char *buff);

@@ -31,6 +31,10 @@ int print_res(char *buff)
     }
     my_putstr("[rush1-");
     my_put_nbr(check_case(buff));
+    my_putstr("] ");
+    my_put_nbr(length(buff));
+    my_putchar(' ');
+    my_put_nbr(height(buff));
     my_putchar('\n');
     return 0;
 }
